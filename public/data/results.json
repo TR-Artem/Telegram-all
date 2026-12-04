@@ -1,6 +1,59 @@
 {
   "history": [
     {
+      "time": "2026-12-04T05:28:05.990Z",
+      "checks": [
+        {
+          "id": "monitoring",
+          "ok": true,
+          "status": 200,
+          "ms": 286,
+          "error": "",
+          "sslDays": 26
+        },
+        {
+          "id": "digest",
+          "ok": true,
+          "status": 200,
+          "ms": 170,
+          "error": "",
+          "sslDays": 26
+        },
+        {
+          "id": "tour",
+          "ok": true,
+          "status": 200,
+          "ms": 210,
+          "error": "",
+          "sslDays": 26
+        },
+        {
+          "id": "blog",
+          "ok": true,
+          "status": 200,
+          "ms": 994,
+          "error": "",
+          "sslDays": 36
+        },
+        {
+          "id": "jobs",
+          "ok": true,
+          "status": 200,
+          "ms": 1374,
+          "error": "",
+          "sslDays": 122
+        },
+        {
+          "id": "old-landing",
+          "ok": false,
+          "status": 404,
+          "ms": 130,
+          "error": "",
+          "sslDays": 26
+        }
+      ]
+    },
+    {
       "time": "2026-12-03T04:08:16.393Z",
       "checks": [
         {
@@ -2294,6 +2347,44 @@
         "msSum": 0,
         "sslDays": 27
       }
+    },
+    "2026-12-04": {
+      "monitoring": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 286,
+        "sslDays": 26
+      },
+      "digest": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 170,
+        "sslDays": 26
+      },
+      "tour": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 210,
+        "sslDays": 26
+      },
+      "blog": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 994,
+        "sslDays": 36
+      },
+      "jobs": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 1374,
+        "sslDays": 122
+      },
+      "old-landing": {
+        "checks": 1,
+        "ok": 0,
+        "msSum": 0,
+        "sslDays": 26
+      }
     }
   },
   "state": {
@@ -2328,7 +2419,7 @@
       "slow": false
     },
     "old-landing": {
-      "streak": 19,
+      "streak": 20,
       "downSince": "2026-11-26T17:01:33.990Z",
       "sslWarn": null,
       "slow": false
