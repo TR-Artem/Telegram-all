@@ -1,6 +1,59 @@
 {
   "history": [
     {
+      "time": "2026-12-05T03:45:06.802Z",
+      "checks": [
+        {
+          "id": "monitoring",
+          "ok": true,
+          "status": 200,
+          "ms": 448,
+          "error": "",
+          "sslDays": 25
+        },
+        {
+          "id": "digest",
+          "ok": true,
+          "status": 200,
+          "ms": 493,
+          "error": "",
+          "sslDays": 25
+        },
+        {
+          "id": "tour",
+          "ok": true,
+          "status": 200,
+          "ms": 604,
+          "error": "",
+          "sslDays": 25
+        },
+        {
+          "id": "blog",
+          "ok": true,
+          "status": 200,
+          "ms": 1458,
+          "error": "",
+          "sslDays": 35
+        },
+        {
+          "id": "jobs",
+          "ok": true,
+          "status": 200,
+          "ms": 1324,
+          "error": "",
+          "sslDays": 121
+        },
+        {
+          "id": "old-landing",
+          "ok": false,
+          "status": 404,
+          "ms": 111,
+          "error": "",
+          "sslDays": 25
+        }
+      ]
+    },
+    {
       "time": "2026-12-04T22:06:26.221Z",
       "checks": [
         {
@@ -2494,40 +2547,40 @@
     },
     "2026-12-05": {
       "monitoring": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 247,
-        "sslDays": 26
+        "checks": 2,
+        "ok": 2,
+        "msSum": 695,
+        "sslDays": 25
       },
       "digest": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 339,
-        "sslDays": 26
+        "checks": 2,
+        "ok": 2,
+        "msSum": 832,
+        "sslDays": 25
       },
       "tour": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 307,
-        "sslDays": 26
+        "checks": 2,
+        "ok": 2,
+        "msSum": 911,
+        "sslDays": 25
       },
       "blog": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 1156,
-        "sslDays": 36
+        "checks": 2,
+        "ok": 2,
+        "msSum": 2614,
+        "sslDays": 35
       },
       "jobs": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 1239,
+        "checks": 2,
+        "ok": 2,
+        "msSum": 2563,
         "sslDays": 121
       },
       "old-landing": {
-        "checks": 1,
+        "checks": 2,
         "ok": 0,
         "msSum": 0,
-        "sslDays": 26
+        "sslDays": 25
       }
     }
   },
@@ -2563,7 +2616,7 @@
       "slow": false
     },
     "old-landing": {
-      "streak": 22,
+      "streak": 23,
       "downSince": "2026-11-26T17:01:33.990Z",
       "sslWarn": null,
       "slow": false
