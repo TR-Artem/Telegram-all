@@ -46,6 +46,18 @@ TELEGRAM_DRY_RUN=1 DIGEST_FORCE=1 node scripts/check.mjs   # дайджест б
 
 ## Скриншоты
 
-`docs/screenshots/` — сводка с одним недоступным сайтом, история проверок, страница «О проверке».
-Скриншот сообщения бота в Telegram добавляется после первого реального падения: он подтверждает,
-что алерт уходит, а не только что он описан в коде.
+`docs/screenshots/`:
+
+- `01-svodka-odin-sayt-upal.jpeg` — сводка с одним недоступным сайтом;
+- `02-istoriya-proverok.jpeg` — история проверок и SSL;
+- `03-o-proverke.jpeg` — страница «О проверке»;
+- `04-telegram-alert.png` — сообщение о падении сайта в Telegram;
+- `05-telegram-digest.png` — недельный дайджест.
+
+### Алерт в Telegram
+
+![Алерт о падении сайта](docs/screenshots/04-telegram-alert.png)
+
+### Недельный дайджест
+
+![Недельный дайджест](docs/screenshots/05-telegram-digest.png)
