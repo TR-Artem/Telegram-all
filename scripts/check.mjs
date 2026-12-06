@@ -40,8 +40,15 @@ async function notify(text) {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ chat_id: TELEGRAM_CHAT_ID, text, disable_web_page_preview: true }),
+    signal: AbortSignal.timeout(15000),
+  }).catch((e) => {
+    // Недоступный Telegram не должен ломать проверку и терять результаты.
+    console.log('Telegram: ошибка отправки —', e.message)
+    return null
   })
-  console.log('Telegram:', response.status)
+  if (response !== null) {
+    console.log('Telegram:', response.status)
+  }
 }
 
 function sslDaysLeft(siteUrl) {
