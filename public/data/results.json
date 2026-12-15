@@ -1,6 +1,59 @@
 {
   "history": [
     {
+      "time": "2026-12-15T05:30:10.460Z",
+      "checks": [
+        {
+          "id": "monitoring",
+          "ok": true,
+          "status": 200,
+          "ms": 386,
+          "error": "",
+          "sslDays": 74
+        },
+        {
+          "id": "digest",
+          "ok": true,
+          "status": 200,
+          "ms": 349,
+          "error": "",
+          "sslDays": 74
+        },
+        {
+          "id": "tour",
+          "ok": true,
+          "status": 200,
+          "ms": 362,
+          "error": "",
+          "sslDays": 74
+        },
+        {
+          "id": "blog",
+          "ok": true,
+          "status": 200,
+          "ms": 1052,
+          "error": "",
+          "sslDays": 25
+        },
+        {
+          "id": "jobs",
+          "ok": true,
+          "status": 200,
+          "ms": 1529,
+          "error": "",
+          "sslDays": 111
+        },
+        {
+          "id": "old-landing",
+          "ok": false,
+          "status": 404,
+          "ms": 77,
+          "error": "",
+          "sslDays": 74
+        }
+      ]
+    },
+    {
       "time": "2026-12-14T08:08:46.711Z",
       "checks": [
         {
@@ -2477,94 +2530,9 @@
           "error": ""
         }
       ]
-    },
-    {
-      "time": "2026-11-23T21:00:00Z",
-      "checks": [
-        {
-          "id": "monitoring",
-          "ok": true,
-          "status": 200,
-          "ms": 514,
-          "error": ""
-        },
-        {
-          "id": "digest",
-          "ok": true,
-          "status": 200,
-          "ms": 154,
-          "error": ""
-        },
-        {
-          "id": "tour",
-          "ok": true,
-          "status": 200,
-          "ms": 674,
-          "error": ""
-        },
-        {
-          "id": "blog",
-          "ok": true,
-          "status": 200,
-          "ms": 924,
-          "error": ""
-        },
-        {
-          "id": "jobs",
-          "ok": true,
-          "status": 200,
-          "ms": 644,
-          "error": ""
-        },
-        {
-          "id": "old-landing",
-          "ok": true,
-          "status": 200,
-          "ms": 244,
-          "error": ""
-        }
-      ]
     }
   ],
   "daily": {
-    "2026-11-15": {
-      "monitoring": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 487,
-        "sslDays": null
-      },
-      "digest": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 127,
-        "sslDays": null
-      },
-      "tour": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 647,
-        "sslDays": null
-      },
-      "blog": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 897,
-        "sslDays": null
-      },
-      "jobs": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 617,
-        "sslDays": null
-      },
-      "old-landing": {
-        "checks": 1,
-        "ok": 1,
-        "msSum": 217,
-        "sslDays": null
-      }
-    },
     "2026-11-16": {
       "monitoring": {
         "checks": 1,
@@ -3666,6 +3634,44 @@
         "msSum": 0,
         "sslDays": 75
       }
+    },
+    "2026-12-15": {
+      "monitoring": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 386,
+        "sslDays": 74
+      },
+      "digest": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 349,
+        "sslDays": 74
+      },
+      "tour": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 362,
+        "sslDays": 74
+      },
+      "blog": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 1052,
+        "sslDays": 25
+      },
+      "jobs": {
+        "checks": 1,
+        "ok": 1,
+        "msSum": 1529,
+        "sslDays": 111
+      },
+      "old-landing": {
+        "checks": 1,
+        "ok": 0,
+        "msSum": 0,
+        "sslDays": 74
+      }
     }
   },
   "state": {
@@ -3700,7 +3706,7 @@
       "slow": false
     },
     "old-landing": {
-      "streak": 17,
+      "streak": 18,
       "downSince": "2026-11-26T17:01:33.990Z",
       "sslWarn": null,
       "slow": false
