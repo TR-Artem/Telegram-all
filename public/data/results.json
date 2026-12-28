@@ -1,6 +1,59 @@
 {
   "history": [
     {
+      "time": "2026-12-28T19:48:38.183Z",
+      "checks": [
+        {
+          "id": "monitoring",
+          "ok": true,
+          "status": 200,
+          "ms": 645,
+          "error": "",
+          "sslDays": 61
+        },
+        {
+          "id": "digest",
+          "ok": true,
+          "status": 200,
+          "ms": 336,
+          "error": "",
+          "sslDays": 61
+        },
+        {
+          "id": "tour",
+          "ok": true,
+          "status": 200,
+          "ms": 292,
+          "error": "",
+          "sslDays": 61
+        },
+        {
+          "id": "blog",
+          "ok": true,
+          "status": 200,
+          "ms": 1334,
+          "error": "",
+          "sslDays": 190
+        },
+        {
+          "id": "jobs",
+          "ok": true,
+          "status": 200,
+          "ms": 1371,
+          "error": "",
+          "sslDays": 97
+        },
+        {
+          "id": "old-landing",
+          "ok": false,
+          "status": 404,
+          "ms": 98,
+          "error": "",
+          "sslDays": 61
+        }
+      ]
+    },
+    {
       "time": "2026-12-28T08:45:58.409Z",
       "checks": [
         {
@@ -2490,59 +2543,6 @@
           "sslDays": 72
         }
       ]
-    },
-    {
-      "time": "2026-12-17T15:38:48.809Z",
-      "checks": [
-        {
-          "id": "monitoring",
-          "ok": true,
-          "status": 200,
-          "ms": 242,
-          "error": "",
-          "sslDays": 72
-        },
-        {
-          "id": "digest",
-          "ok": true,
-          "status": 200,
-          "ms": 323,
-          "error": "",
-          "sslDays": 72
-        },
-        {
-          "id": "tour",
-          "ok": true,
-          "status": 200,
-          "ms": 241,
-          "error": "",
-          "sslDays": 72
-        },
-        {
-          "id": "blog",
-          "ok": true,
-          "status": 200,
-          "ms": 1255,
-          "error": "",
-          "sslDays": 23
-        },
-        {
-          "id": "jobs",
-          "ok": true,
-          "status": 200,
-          "ms": 1578,
-          "error": "",
-          "sslDays": 108
-        },
-        {
-          "id": "old-landing",
-          "ok": false,
-          "status": 404,
-          "ms": 113,
-          "error": "",
-          "sslDays": 72
-        }
-      ]
     }
   ],
   "daily": {
@@ -3650,37 +3650,37 @@
     },
     "2026-12-28": {
       "monitoring": {
-        "checks": 3,
-        "ok": 3,
-        "msSum": 956,
+        "checks": 4,
+        "ok": 4,
+        "msSum": 1601,
         "sslDays": 61
       },
       "digest": {
-        "checks": 3,
-        "ok": 3,
-        "msSum": 1062,
+        "checks": 4,
+        "ok": 4,
+        "msSum": 1398,
         "sslDays": 61
       },
       "tour": {
-        "checks": 3,
-        "ok": 3,
-        "msSum": 845,
+        "checks": 4,
+        "ok": 4,
+        "msSum": 1137,
         "sslDays": 61
       },
       "blog": {
-        "checks": 3,
-        "ok": 3,
-        "msSum": 3254,
+        "checks": 4,
+        "ok": 4,
+        "msSum": 4588,
         "sslDays": 190
       },
       "jobs": {
-        "checks": 3,
-        "ok": 3,
-        "msSum": 3297,
-        "sslDays": 98
+        "checks": 4,
+        "ok": 4,
+        "msSum": 4668,
+        "sslDays": 97
       },
       "old-landing": {
-        "checks": 3,
+        "checks": 4,
         "ok": 0,
         "msSum": 0,
         "sslDays": 61
@@ -3719,7 +3719,7 @@
       "slow": false
     },
     "old-landing": {
-      "streak": 71,
+      "streak": 72,
       "downSince": "2026-11-26T17:01:33.990Z",
       "sslWarn": null,
       "slow": false
